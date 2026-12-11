@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 2 - User Registration</title>
+</head>
+<body>
+
+<h2>User Registration Form</h2>
+
+<form action="/submit" method="POST" onsubmit="return validateForm()">
+
+    <input type="text" id="fullname" name="fullname" placeholder="Full Name">
+    <br><br>
+
+    <input type="email" id="email" name="email" placeholder="Email">
+    <br><br>
+
+    <input type="password" id="password" name="password" placeholder="Password">
+    <br><br>
+
+    <input type="number" id="age" name="age" placeholder="Age">
+    <br><br>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+<p style="color:red;"><%= error %></p>
+<p style="color:green;"><%= message %></p>
+
+<script>
+function validateForm() {
+
+    let fullname = document.getElementById("fullname").value;
+    let password = document.getElementById("password").value;
+
+    if(fullname === "") {
+        alert("Full Name is required");
+        return false;
+    }
+
+    if(password.length < 6) {
+        alert("Password must be at least 6 characters");
+        return false;
+    }
+
+    return true;
+}
+</script>
+
+</body>
+</html>

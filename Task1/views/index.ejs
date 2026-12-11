@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cognifyz Task 1</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .container{
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+            width:300px;
+            text-align:center;
+        }
+
+        input{
+            width:90%;
+            padding:10px;
+            margin:10px 0;
+        }
+
+        button{
+            background:green;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            cursor:pointer;
+        }
+  
+        .success{
+            color:green;
+            margin-top:15px;
+            font-weight:bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>User Form</h2>
+
+    <form action="/submit" method="POST">
+        <input type="text" name="Username" placeholder="Enter Username" required>
+
+        <input type="password" name="Password" placeholder="Enter Password" required>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <% if(message){ %>
+        <p class="success"><%= message %></p>
+    <% } %>
+
+</div>
+
+</body>
+</html>

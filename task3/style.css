@@ -1,0 +1,253 @@
+css{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#dbeafe,#f0f9ff,#ede9fe);
+    overflow-x:hidden;
+}
+
+/* Navbar */
+
+.navbar{
+    background:rgba(0,0,0,.65);
+    backdrop-filter:blur(12px);
+    transition:.5s;
+}
+
+.navbar-brand{
+    color:#fff;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:#fff !important;
+    margin-left:15px;
+    transition:.4s;
+}
+
+.nav-link:hover{
+    color:#ffd43b !important;
+}
+
+/* Hero */
+
+.hero{
+    height:100vh;
+    background:url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1600") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.55);
+}
+
+.overlay{
+    position:relative;
+    z-index:1;
+    text-align:center;
+    color:white;
+    animation:fadeIn 2s;
+}
+
+.overlay h1{
+    font-size:65px;
+    font-weight:bold;
+}
+
+.overlay p{
+    font-size:22px;
+    margin:20px 0;
+}
+
+.btn{
+    border-radius:30px;
+    padding:12px 35px;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+/* Section Title */
+
+section h2{
+    font-size:40px;
+    font-weight:bold;
+    color:#1b4965;
+    margin-bottom:40px;
+}
+
+/* About */
+
+#about{
+    background:white;
+    border-radius:20px;
+    margin-top:70px;
+    margin-bottom:70px;
+    padding:50px;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+#about img{
+    transition:.5s;
+}
+
+#about img:hover{
+    transform:scale(1.05);
+}
+
+/* Destination */
+
+#destinations{
+    background:linear-gradient(to right,#89f7fe,#66a6ff);
+    padding:80px 0;
+}
+
+.destination-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.5s;
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+.destination-card img{
+    height:250px;
+    object-fit:cover;
+}
+
+.destination-card:hover{
+    transform:translateY(-15px);
+}
+
+/* Services */
+
+#services{
+    padding:80px 0;
+}
+
+#services .col-md-3{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    margin-bottom:25px;
+    transition:.5s;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+#services .col-md-3:hover{
+    background:#0d6efd;
+    color:white;
+    transform:scale(1.05);
+}
+
+#services i{
+    margin-bottom:20px;
+}
+
+/* Gallery */
+
+#gallery img{
+    border-radius:20px;
+    transition:.5s;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+#gallery img:hover{
+    transform:scale(1.08);
+}
+
+/* Contact */
+
+#contact{
+    background:white;
+    padding:50px;
+    border-radius:20px;
+    margin-top:60px;
+    margin-bottom:60px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+input,
+textarea{
+    border-radius:10px !important;
+    padding:12px !important;
+}
+
+button{
+    transition:.4s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* Footer */
+
+footer{
+    background:linear-gradient(to right,#141e30,#243b55);
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+/* Animation */
+
+@keyframes fadeIn{
+
+0%{
+opacity:0;
+transform:translateY(50px);
+}
+
+100%{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.overlay h1{
+font-size:40px;
+}
+
+.overlay p{
+font-size:18px;
+}
+
+#about{
+padding:25px;
+}
+
+#contact{
+padding:25px;
+}
+
+.navbar-brand{
+font-size:22px;
+}
+
+section h2{
+font-size:30px;
+}
+
+}

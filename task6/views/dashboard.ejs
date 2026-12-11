@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SecureAuth Pro - Dashboard</title>
+
+    <link rel="stylesheet" href="/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>🎉 Welcome</h1>
+
+        <h2><%= user.name %></h2>
+
+        <br>
+
+        <p><strong>📧 Email:</strong> <%= user.email %></p>
+
+        <br>
+
+        <p>🔐 JWT Status: <span style="color:lime;">Authenticated</span></p>
+
+        <br>
+
+        <p>🗄️ Database: <span style="color:lime;">MongoDB Connected</span></p>
+
+        <br>
+
+        <a href="/logout">
+            <button>Logout</button>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
